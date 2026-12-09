@@ -14,3 +14,7 @@ The design I have built here is the is simply the microcontroller section. This 
 <img width="978" height="653" alt="Screenshot 2026-10-31 223944" src="https://github.com/user-attachments/assets/9b377b3a-c625-41fd-aaf8-6c0764f52ad9" />
 
 The control is not doing very much but the program will allow this to be able to display signs etc.
+
+# How it works
+
+There are two sections to this project, the micro controller (Which controls the input) and the LED Matrix module (MAX7219 module) (Which controls the output)
