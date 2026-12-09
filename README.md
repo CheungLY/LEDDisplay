@@ -18,3 +18,11 @@ The control is not doing very much but the program will allow this to be able to
 # How it works
 
 There are two sections to this project, the micro controller (Which controls the input) and the LED Matrix module (MAX7219 module) (Which controls the output)
+
+The issue weith connecting a microcontroller directly is that there firstly the power requirements will not be met, and secondly the logical high will be too low from the microcontrller (micro controller 3.3v, I need 3.5v)
+
+Description is up above for both of these:
+
+The connection then allows the microcontroller to communicate with the MAX7219 Module using the DIN, CLK and CS.
+
+I add these connections as well as GND and +5v via a set of female connection in a 5 pin connector.
