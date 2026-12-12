@@ -1,10 +1,9 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 PCB,1,JLCPCB,$4.10,$4.10,https://cart.jlcpcb.com/shopcart/cart/
 C541852,1,LCSC,$0.72,$0.72,https://www.lcsc.com/product-detail/C541852.html
-C440198,1,LCSC,$0.98,$0.98,https://www.lcsc.com/product-detail/C440198.html
-C49678,1,LCSC,$0.41,$0.41,https://www.lcsc.com/product-detail/C49678.html
-C155176,1,LCSC,$0.40,$0.40,https://www.lcsc.com/product-detail/C155176.html
+C440198,1,AliExpress,$1.70,$1.70,https://www.aliexpress.com/item/1005006186888242.html?spm=a2g0o.cart.0.0.5d2c38daVAligK&mp=1&sourceType=570&pdp_npi=6%40dis%21USD%21USD+4.09%21USD+2.25%21%21USD+2.25%21%21%21%40210384a717970360333066793e10ce%2112000036220573165%21ct%21GB%218580237055%21%211%210%21&pdp_ext_f=%7B%22cart2PdpParams%22%3A%7B%22sourceType%22%3A%22570%22%2C%22cartSource%22%3A%22main%22%7D%7D
+C49678,1,AliExpress,$1.70,$1.70,https://www.aliexpress.com/item/1005011718068662.html?spm=a2g0o.cart.0.0.5d2c38da5ijiLN&mp=1&pdp_npi=6%40dis%21USD%21USD+7.21%21USD+3.40%21%21USD+3.40%21%21%21%402161390417970371238715504e0eb3%2112000056337519147%21ct%21GB%218580237055%21%211%210%21
+SN74AHCT125N,1,AliExpress,$1.27,$1.27,https://www.aliexpress.com/item/1005013779088997.html?spm=a2g0o.cart.0.0.5d2c38daTVTW6e&mp=1&pdp_npi=6%40dis%21USD%21USD+6.73%21USD+1.27%21%21USD+1.27%21%21%21%40210384a717970363110302196e10ce%2112000062186332342%21ct%21GB%218580237055%21%211%210%21
 MAX7219 4in1 Modules,1,Aliexpress,$3.08,$3.08,https://aliexpress.com/item/1005008982725347.html?spm=a2g0o.cart.0.0.5eb338daVBVDWK&mp=1&pdp_npi=6%40dis%21GBP%21GBP%206.38%21GBP%202.30%21%21GBP%202.30%21%21%21%402103842a17935681590432516e0f55%2112000047454920663%21ct%21UK%218580237055%21%211%210%21
 XIAO RP2040,1,Aliexpress,$1.35,$1.35,https://www.aliexpress.com/item/1005013232776575.html?spm=a2g0o.cart.0.0.464938da78zjCT&mp=1&pdp_npi=6%40dis%21GBP%21GBP+4.66%21GBP+1.01%21%21GBP+1.01%21%21%21%402103842a17935681381601795e0f55%2112000060559089132%21ct%21UK%218580237055%21%211%210%21
-Estimated total shipping,1,,,$15.38,
-Estimated total shipping,1,,,$17.38,
+Estimated total shipping,1,,,$10.30,
