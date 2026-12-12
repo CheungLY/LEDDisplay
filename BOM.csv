@@ -1,6 +1,6 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 PCB,1,JLCPCB,$4.10,$4.10,https://cart.jlcpcb.com/shopcart/cart/
-C541852,1,LCSC,$0.72,$0.72,https://www.lcsc.com/product-detail/C541852.html
+C541852,1,AliExpress,$0.72,$0.72,https://www.aliexpress.com/item/1005007235591794.html?spm=a2g0o.cart.0.0.5d2c38daVAligK&mp=1&sourceType=570&pdp_npi=6%40dis%21USD%21USD+7.50%21USD+2.00%21%21USD+2.00%21%21%21%40210384a717970360333066793e10ce%2112000039908542822%21ct%21GB%218580237055%21%211%210%21&pdp_ext_f=%7B%22cart2PdpParams%22%3A%7B%22sourceType%22%3A%22570%22%2C%22cartSource%22%3A%22main%22%7D%7D
 C440198,1,LCSC,$0.98,$0.98,https://www.lcsc.com/product-detail/C440198.html
 C49678,1,LCSC,$0.41,$0.41,https://www.lcsc.com/product-detail/C49678.html
 C155176,1,LCSC,$0.40,$0.40,https://www.lcsc.com/product-detail/C155176.html
